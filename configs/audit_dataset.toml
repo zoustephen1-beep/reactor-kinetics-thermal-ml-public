@@ -1,0 +1,21 @@
+[dataset]
+# Fresh case-level seed reserved for post-training audit; do not reuse for fitting.
+case_count = 100
+random_seed = 20261215
+train_fraction = 0.70
+validation_fraction = 0.15
+test_fraction = 0.15
+start_time_s = 0.0
+end_time_s = 0.50
+sample_count = 101
+pulse_start_s = 0.05
+solver = "Radau"
+relative_tolerance = 1.0e-8
+absolute_tolerance = 1.0e-10
+maximum_step_s = 0.005
+
+[parameter_ranges]
+reactivity_amplitude = [-5.0e-5, 1.5e-4]
+pulse_duration_s = [0.025, 0.075]
+coolant_heat_removal_scale = [0.80, 1.20]
+inlet_temperature_K = [475.0, 485.0]

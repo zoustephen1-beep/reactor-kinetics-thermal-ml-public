@@ -1,0 +1,17 @@
+# Archived candidate search only. The active configuration is training.toml.
+[training]
+random_seed = 20261214
+max_iterations = 1200
+tolerance = 1.0e-5
+no_improvement_iterations = 25
+alpha = 0.001
+
+# Validation selects one architecture; the test split is held until final evaluation.
+[[candidates]]
+hidden_layer_sizes = [32, 32]
+
+[[candidates]]
+hidden_layer_sizes = [64, 32]
+
+[[candidates]]
+hidden_layer_sizes = [64, 64]

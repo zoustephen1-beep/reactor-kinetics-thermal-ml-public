@@ -1,0 +1,28 @@
+[kinetics]
+# U-235 thermal-fission six-group teaching data; beta values are rounded.
+beta_i = [0.00021, 0.00142, 0.00127, 0.00257, 0.00075, 0.00027]
+half_life_s = [55.7, 22.7, 6.2, 2.3, 0.61, 0.23]
+prompt_generation_time_s = 5.0e-5
+initial_neutron_density = 1.0
+
+[thermal]
+# Deliberately illustrative lumped values, internally consistent at steady state.
+reference_power_W = 1.0e6
+fuel_heat_capacity_J_K = 2.0e6
+coolant_heat_capacity_J_K = 1.0e7
+fuel_coolant_conductance_W_K = 1.0e4
+coolant_heat_removal_W_K = 5.0e4
+inlet_temperature_K = 480.0
+initial_fuel_temperature_K = 600.0
+initial_coolant_temperature_K = 500.0
+fuel_feedback_per_K = -2.0e-5
+coolant_feedback_per_K = -5.0e-5
+
+[simulation]
+start_time_s = 0.0
+end_time_s = 2.0
+sample_count = 401
+solver = "Radau"
+relative_tolerance = 1.0e-8
+absolute_tolerance = 1.0e-10
+maximum_step_s = 0.01

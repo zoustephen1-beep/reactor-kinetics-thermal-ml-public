@@ -1,0 +1,23 @@
+[dataset]
+# Small initial dataset; increase case_count for model training after inspecting coverage.
+case_count = 200
+random_seed = 20261214
+train_fraction = 0.70
+validation_fraction = 0.15
+test_fraction = 0.15
+start_time_s = 0.0
+end_time_s = 0.50
+sample_count = 101
+pulse_start_s = 0.05
+solver = "Radau"
+relative_tolerance = 1.0e-8
+absolute_tolerance = 1.0e-10
+maximum_step_s = 0.005
+
+[parameter_ranges]
+# Reactivity is dimensionless Delta-k/k; pulse amplitude remains far below beta_total.
+reactivity_amplitude = [-5.0e-5, 1.5e-4]
+pulse_duration_s = [0.025, 0.075]
+# This is a lumped heat-removal proxy for flow, not a mass-flow rate.
+coolant_heat_removal_scale = [0.80, 1.20]
+inlet_temperature_K = [475.0, 485.0]

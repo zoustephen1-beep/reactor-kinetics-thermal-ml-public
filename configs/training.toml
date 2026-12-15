@@ -1,0 +1,16 @@
+[training]
+random_seed = 20261214
+max_epochs = 600
+patience = 60
+minimum_validation_improvement = 1.0e-5
+hidden_layer_sizes = [64, 64]
+activation = "relu"
+solver = "adam"
+learning_rate = 1.0e-3
+alpha = 1.0e-4
+batch_size = 256
+progress_every = 1
+
+[output]
+output_dir = "results/g4"
+plot_dpi = 160
